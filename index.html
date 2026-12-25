@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For my Kannma 💗</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;
+ font-family:Georgia,serif;
+ color:#fff;text-align:center;
+ background:linear-gradient(150deg,#071b24,#123b39,#471c35);
+ overflow-x:hidden;
+}
+main{max-width:520px;margin:auto;padding:35px 22px}
+h1{color:#ffd9e8;font-size:34px}
+h2{color:#ffe0eb}
+.card{
+ background:#ffffff12;border:1px solid #ffffff35;
+ border-radius:22px;padding:28px 20px;
+ margin:25px 0;box-shadow:0 10px 35px #0004;
+}
+p{font-size:18px;line-height:1.7}
+button{
+ background:#e94f83;color:white;border:0;
+ border-radius:30px;padding:14px 25px;
+ font-size:16px;margin:10px;cursor:pointer;
+}
+button:active{transform:scale(.95)}
+.heart{font-size:55px;animation:pulse 1.2s infinite}
+.snow{position:fixed;top:-20px;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@keyframes pulse{50%{transform:scale(1.2)}}
+.page{display:none}
+.page.active{display:block}
+footer{opacity:.7;font-size:13px;margin:30px}
+</style>
+</head>
+<body>
+
+<audio id="music" loop>
+<!-- Add your own legally usable Snowman audio URL below -->
+<source src="snowman.mp3" type="audio/mpeg">
+</audio>
+
+<main>
+<h1>For my Kannma 💗</h1>
+<button onclick="toggleMusic()">♫ Play Snowman</button>
+<p>A little Christmas story, made with love 🎄</p>
+
+<section class="page active" id="p0">
+<div class="card">
+<div class="heart">🎄</div>
+<h2>For my Kannma💗</h2>
+<p>Some feelings don't fit inside a gift box…</p>
+<p>So this Christmas, I made you a tiny world of our own. No quiz. No right or wrong answers. Just little moments I wish I could share with you right now.</p>
+<p>❄️💗🎄</p>
+<p>Take my hand, Kannma. Let's go somewhere warm, even if the world outside is cold.</p>
+<button onclick="next()">Come, let's begin 💗</button>
+</div>
+</section>
+
+<section class="page" id="p1">
+<div class="card">
+<h2>Level 1 · If I could see you right now… 🫂</h2>
+<p>I wouldn't need a big speech. I'd just walk up to you and hold you in the warmest hug.</p>
+<p>Stay in this hug for a little moment…</p>
+<button onmousedown="hug()" ontouchstart="hug()" onmouseup="release()" ontouchend="release()">Hold on a little longer 🫂</button>
+<p id="hugtext">Tap and let the hug last…</p>
+<button onclick="next()">When you're ready, come closer 💗</button>
+</div>
+</section>
+
+<section class="page" id="p2">
+<div class="card">
+<h2>Level 2 · A little forehead kiss 😘</h2>
+<p>A soft kiss on your forehead, just to remind you that you're precious to me. And one on your cheek because… well, I couldn't resist. 🥹</p>
+<div class="heart">💋</div>
+<p>Tap the little heart to send a kiss through the screen.</p>
+<button onclick="kiss()">Send a kiss 💋</button>
+<p id="kisstext"></p>
+<button onclick="next()">One more moment…</button>
+</div>
+</section>
+
+<section class="page" id="p3">
+<div class="card">
+<h2>Level 3 · Just holding hands 🤝</h2>
+<p>Imagine we're walking together under Christmas lights. No rush, no noise. Your hand in mine, and the whole evening feels perfect.</p>
+<div class="heart">🫶</div>
+<button onmousedown="hand()" ontouchstart="hand()" onmouseup="releaseHand()" ontouchend="releaseHand()">Hold my hand 💗</button>
+<p id="handtext">Press and hold the button to keep our hands together.</p>
+<button onclick="next()">Walk with me a little further ✨</button>
+</div>
+</section>
+
+<section class="page" id="p4">
+<div class="card">
+<h2>Level 4 · The things that make you, you 🌟</h2>
+<p>My beautiful, tall girl with the dancing feet, a heart full of dreams, a love for chocolates, and a soft spot for Kitty. I hope you never stop dreaming big or dancing through life.</p>
+<p>💃 🍫 🐱 🎀 ⭐</p>
+<p>May your days be as sweet as chocolate, your dreams as bright as these lights, and your heart always full of reasons to smile.</p>
+<button onclick="next()">There's something I miss… 💌</button>
+</div>
+</section>
+
+<section class="page" id="p5">
+<div class="card">
+<h2>Level 5 · I miss the little things 🥺💗</h2>
+<p>I miss the hugs that make everything feel okay. I miss those kisses, holding your hand, being close to you, and all the tiny ordinary moments that become special just because they're with you.</p>
+<p>Sometimes I wish I could pause time in one of those moments and stay there a little longer.</p>
+<p>Sending you the biggest virtual hug until I can give you a real one. 🫂</p>
+<button onclick="next()">Open my Christmas wish 💌</button>
+</div>
+</section>
+
+<section class="page" id="p6">
+<div class="card">
+<div class="heart">🎄💗✨</div>
+<h1>Merry Christmas, Kannma💗</h1>
+<p>My sweetest Kannma,</p>
+<p>If I could give you one thing this Christmas, it would be the chance to see yourself through my eyes — beautiful, special, full of talent, and carrying so many dreams worth chasing.</p>
+<p>I hope life gives you a thousand reasons to dance, endless chocolates to enjoy, cute Kitty moments, and the courage to make every dream come true.</p>
+<p>And selfishly, I hope I get to share more hugs, kisses, hand-holding walks, silly laughs and quiet moments with you. I miss them more than I can explain.</p>
+<p>Until I can hold you close, let this little game carry one big hug from me to you.</p>
+<h2>Merry Christmas, my Kannma! 🫂💋</h2>
+<p>Always sending you love,<br><b>Chello 💗</b></p>
+<button onclick="restart()">Replay our little story ↻</button>
+</div>
+</section>
+<footer>A Christmas wish wrapped in hugs, kisses & starlight ✨</footer>
+</main>
+
+<script>
+let current=0;
+function next(){
+ document.getElementById("p"+current).classList.remove("active");
+ current++;
+ document.getElementById("p"+current).classList.add("active");
+ window.scrollTo(0,0);
+}
+function restart(){
+ document.getElementById("p"+current).classList.remove("active");
+ current=0;
+ document.getElementById("p0").classList.add("active");
+ window.scrollTo(0,0);
+}
+function toggleMusic(){
+ let m=document.getElementById("music");
+ if(m.paused){m.play().catch(()=>alert("Add snowman.mp3 beside index.html to play music."));}
+ else m.pause();
+}
+function hug(){document.getElementById("hugtext").innerText="A little tighter… I'm not letting go 🫂💗"}
+function release(){document.getElementById("hugtext").innerText="Sending you the warmest hug 💗"}
+function kiss(){document.getElementById("kisstext").innerText="Mwahhh! One sweet kiss just for you 😘💋"}
+function hand(){document.getElementById("handtext").innerText="Your hand fits perfectly in mine 🫶"}
+function releaseHand(){document.getElementById("handtext").innerText="I'll hold it again whenever you want 💗"}
+for(let i=0;i<35;i++){
+ let s=document.createElement("div");
+ s.className="snow";s.innerHTML="❄";
+ s.style.left=Math.random()*100+"vw";
+ s.style.animationDuration=(5+Math.random()*8)+"s";
+ s.style.animationDelay=Math.random()*8+"s";
+ s.style.fontSize=(10+Math.random()*15)+"px";
+ document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
